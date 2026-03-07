@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="styles.css">
+<title>Survey Form</title>
+    </head>
+    <body>
+<h1 id="title">Survey Form</h1>
+<p id="description">Please fill out this form. We'd love to get your feedback!</p>
+<form id="survey-form">
+    <label id="name-label" for="name">Name <input type="text" id="name" placeholder="Enter your full name" required/></label>
+    <label id="email-label" for="email">Email <input type="email" id="email" placeholder="Enter your email address" required/></label>
+    <label id="number-label" for="number">Age <input type="number" id="number" min="18" max="90" placeholder="Enter your age" required/></label>
+    <label for="dropdown">Select your favourite category</label>
+    <select id="dropdown" name="dropdown">
+        <option value="">Select an option</option>
+        <option value="coffee">Coffee</option>
+        <option value="cocktail">Cocktail</option>
+        <option value="mocktail">Mocktail</option>
+        <option value="other">Other</option>
+    </select>
+
+    <p>Did you enjoy our services?</p>
+    <label><input type="radio" name="service" value="yes"/>Yes</label>
+    <label><input type="radio" name="service" value="no"/>No</label>
+<p>Which events are you interested in?(Select all that apply)</p>
+<label><input type="checkbox" name="events" value="private"/>Private events</label>
+<label><input type="checkbox" name="events" value="public"/>Public events</label>
+<label><input type="checkbox" name="events" value="cooperate"/>Cooperate events </label>
+<label> <input type="checkbox" name="events"  value="birthday"/>Birthday events </label>
+    <label for="comments">Additional comment:</label>
+    <textarea id="comments" name="comments" placeholder="Enter your feedback here"></textarea></p>
+    <input type="submit" id="submit" value="submit"/>
+</form>
+    </body>
+</html>
